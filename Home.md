@@ -20,9 +20,7 @@ Install python-gphoto2 :
 
 `sudo apt-get install python-dev python-pip`
 
-
-
-
+`sudo pip install gphoto2`
 
 # Test
 
