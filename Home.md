@@ -7,3 +7,7 @@ Update system :
 Install pygame :
 
 `sudo apt-get install python-pygame`
+
+Install git :
+
+`sudo apt-get install git`
