@@ -18,4 +18,5 @@ Install and compile libgphoto2 and gphoto2 (for testing installation) from sourc
 
 Connect your DSLR by USB to the raspberry.
 
-# Setup
+# Test
+`gphoto2 --summary`
