@@ -16,7 +16,8 @@ Install and compile libgphoto2 and gphoto2 (for testing installation) from sourc
 
 `wget https://raw.githubusercontent.com/gonzalo/gphoto2-updater/master/gphoto2-updater.sh && chmod +x gphoto2-updater.sh && sudo ./gphoto2-updater.sh`
 
+# Test
+
 Connect your DSLR by USB to the raspberry.
 
-# Test
 `gphoto2 --summary`
