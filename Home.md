@@ -20,4 +20,9 @@ Install and compile libgphoto2 and gphoto2 (for testing installation) from sourc
 
 Connect your DSLR by USB to the raspberry.
 
-`gphoto2 --summary`
+`gphoto2 --auto-detect` => should return your connected DSLR.
+
+`gphoto2 --capture-image-and-download` => should take a picture and save a file in current directory.
+
+`gphoto2 --capture-movie` + CTRL+C after few seconds => should save a mjpeg movie in current directory.
+
