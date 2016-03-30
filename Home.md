@@ -11,3 +11,7 @@ Install pygame :
 Install git :
 
 `sudo apt-get install git`
+
+Install gphoto2 and libgphoto2 from source :
+
+`wget https://raw.githubusercontent.com/gonzalo/gphoto2-updater/master/gphoto2-updater.sh && chmod +x gphoto2-updater.sh && sudo ./gphoto2-updater.sh`
