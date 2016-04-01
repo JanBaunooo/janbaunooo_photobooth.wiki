@@ -22,6 +22,10 @@ Install python-gphoto2 :
 
 `sudo pip install gphoto2`
 
+Install dependencies :
+
+`sudo apt-get install python-pil`
+
 # Test
 
 Connect your DSLR by USB to the raspberry.
